@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/rrc-w2025-psharma/module_6_part3-backend:cb833efbe50355c777d5f82d7f2d8a09c8257fef
+          image: ghcr.io/rrc-w2025-psharma/module_6_part3-backend:b8f1f77f69046e510eb912119dfb584307150aa6
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
